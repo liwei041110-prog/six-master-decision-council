@@ -1,0 +1,6 @@
+interface:
+  display_name: "六位大师决策团"
+  short_description: "六种思想视角，推演生活、投资、事业与产品决策并整理行动"
+  default_prompt: "使用 $six-master-decision-council 帮我推演这件决策，并整理分歧、风险与下一步。"
+policy:
+  allow_implicit_invocation: true
